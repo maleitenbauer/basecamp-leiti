@@ -38,10 +38,10 @@ class MyReportContributor(private val things: ThingRepository) : WeeklyReportCon
 - Only give a `score` when "more is better up to a goal" is natural (routines done, practice done, staying under a
   calorie limit). Counts with no target, like todos, have no score; they would only make the average meaningless.
 - Keep the maths in a pure function (see `RoutineReport.build`, `TodoReport`, `NutritionReport`,
-  `Cs2PracticeReport`) so it's unit-testable without a database; the contributor just loads the data and calls it.
+  `Cs2PracticeReport`, `PianoReport`) so it's unit-testable without a database; the contributor just loads the data and calls it.
 - A contributor that throws is logged and skipped; it never breaks the whole report.
 
-Current sections: Routines (10), Todos (20), Training (25), Nutrition (30), CS2 practice (40). Shopping isn't in the report yet.
+Current sections: Routines (10), Todos (20), Training (25), Nutrition (30), CS2 practice (40), Piano (50). Shopping isn't in the report yet.
 
 ## Welcome messages
 

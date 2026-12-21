@@ -77,7 +77,8 @@ real done state belong here, which is why **calories and shopping don't contribu
 and a shopping list isn't a today thing.
 
 Currently counted: **routines** (open + done today), **todos** (overdue or due today and still open + finished today),
-**CS2 practice** (every active item). Each item weighs the same, so a module with many items moves the bar more.
+**CS2 practice** (every active item), **piano** (today's daily challenge, once you've used it, and only if it
+isn't linked to a routine — that routine already counts it). Each item weighs the same, so a module with many items moves the bar more.
 
 ### What the framework guarantees
 
