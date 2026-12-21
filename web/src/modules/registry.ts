@@ -91,6 +91,26 @@ export const modules: ModuleInfo[] = [
 		]
 	},
 	{
+		id: 'music',
+		name: 'Music',
+		href: '/music',
+		icon: '🎹',
+		description: 'Instrument practice',
+		submodules: [
+			{
+				id: 'piano',
+				name: 'Piano',
+				href: '/music/piano',
+				description: 'Sight-reading drills — name the note on the staff — and a daily challenge that ticks off a routine',
+				pages: [
+					{ id: 'practice', name: 'Practice', href: '/music/piano' },
+					{ id: 'challenge', name: 'Daily challenge', href: '/music/piano/challenge' },
+					{ id: 'progress', name: 'Progress', href: '/music/piano/progress' }
+				]
+			}
+		]
+	},
+	{
 		id: 'report',
 		name: 'Report',
 		href: '/report',

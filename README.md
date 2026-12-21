@@ -108,6 +108,12 @@ run at the gym with a timer, a rest timer, motivation messages and automatic fin
 Daily and weekly routines (timed or just checked off) with a configurable daily reminder of what is still open.
 See [docs/routine.md](docs/routine.md).
 
+## Music > Piano
+
+Sight-reading practice — a note appears on the staff, you name it by tapping a key, typing the letter or playing it on a
+MIDI keyboard — weighted towards the notes you miss. A daily challenge that, once passed, ticks off a routine of your
+choice. Treble/bass/both, ledger lines, sharps and flats, English or German note names. See [docs/piano.md](docs/piano.md).
+
 ## Home dashboard
 
 The home page shows an overall "done today" bar and a tile per module (routines, todos, calories, shopping, CS2
